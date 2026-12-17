@@ -2,11 +2,11 @@
 
 Share your clipboard, screenshots and files between a Mac and an Android phone over Wi-Fi.
 
-**Requires an Apple silicon Mac with macOS 13 or later.** Transfers need the Android companion, which is still in closed testing.
+**Requires an Apple silicon Mac with macOS 13 or later.** Transfers need the [Android beta](https://qlypp.app/#android) on Android 13 or later.
 
 **Before opening** · Apple has not notarized this build. macOS may say it can’t verify Qlypp. Only continue if you trust the download. Stop if macOS reports damage, malware or a threat to your Mac.
 
-[Download Qlypp 0.1.33 for Mac](https://github.com/maxwhyamscc/Qlypp-downloads/releases/download/v0.1.33/Qlypp-Mac-0.1.33.dmg) · [Release notes and checksum](https://github.com/maxwhyamscc/Qlypp-downloads/releases/tag/v0.1.33)
+[Download Qlypp 0.1.36 for Mac](https://github.com/maxwhyamscc/Qlypp-downloads/releases/download/v0.1.36/Qlypp-Mac-0.1.36.dmg) · [Release notes and checksum](https://github.com/maxwhyamscc/Qlypp-downloads/releases/tag/v0.1.36)
 
 ## Install
 
